@@ -482,6 +482,8 @@ dependencies = [
  "cosmic-theme",
  "cosmic-theme-bundle-config",
  "image",
+ "ron",
+ "serde_json",
  "sha2 0.10.9",
  "tempfile",
  "walkdir",

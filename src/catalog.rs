@@ -95,6 +95,10 @@ fn component(pin: &Pin, zip: &[u8], base_url: &str) -> Result<Element, String> {
             .push(XMLNode::Element(screenshots.clone()));
     }
 
+    // What it carries besides colors, for the store to show
+    let includes = crate::includes::of(&component).map_err(|err| format!("{}: {err}", pin.id))?;
+    crate::includes::set_custom(&mut component, crate::includes::KEY, &includes.join(","));
+
     if component.get_child("provides").is_none() {
         component
             .children
