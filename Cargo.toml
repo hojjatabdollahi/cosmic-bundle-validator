@@ -6,7 +6,7 @@ description = "Validate COSMIC theme bundles"
 license = "GPL-3.0-only"
 
 [dependencies]
-cosmic-theme-bundle-config = { git = "https://github.com/pop-os/cosmic-settings", rev = "aaaf4e03816f20ba9c70e8428ac693b30fd76f59" }
+cosmic-theme-bundle-config = { git = "https://github.com/pop-os/cosmic-settings", rev = "b0410d05ff06ee51be4e21445a0749b0ad8411c1" }
 appstream = { git = "https://github.com/jackpot51/appstream" }
 base64 = "0.23"
 cosmic-bg-config = { git = "https://github.com/pop-os/cosmic-bg" }
